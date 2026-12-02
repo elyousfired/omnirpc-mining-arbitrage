@@ -1,1 +1,3 @@
 ﻿chain_id,chain_name,symbol,address,tx_count,unique_callers,blocks_active,total_value_native,mint_events_in_window,decoded_functions,detection_reason
+250,Fantom Opera,FTM,0xef4b763385838fffc708000f884026b8c0434275,2,2,2,0.0,4,"claimMintRewardAndShare(address,uint256)",ABI Tokens: claimmintrewardandshare
+8453,Base,ETH,0x12577cf0d8a07363224d6909c54c056a183e13b3,1,1,1,0.0,1,"mine(uint256,string,uint256)",ABI Tokens: mine
