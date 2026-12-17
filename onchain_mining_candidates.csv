@@ -1,3 +1,1 @@
 ﻿chain_id,chain_name,symbol,address,tx_count,unique_callers,blocks_active,total_value_native,mint_events_in_window,decoded_functions,detection_reason
-1,Ethereum Mainnet,ETH,0xe957ea0b072910f508dd2009f4acb7238c308e29,1,1,1,0.0,1,mine(uint256),ABI Tokens: mine
-252,Fraxtal,FRAX,0xed403d48e2bc946438b5686aa1ad65056ccf9512,2,1,2,0.0,0,proveStateRoot(bytes),ABI Tokens: prove
