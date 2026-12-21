@@ -1,16 +1,29 @@
 {
   "agent_name": "OmniRPC Autonomous Mining Agent",
   "version": "3.0",
-  "total_cycles": 128,
-  "cursor_evm_offset": 532,
-  "cursor_bs_offset": 1,
-  "cursor_query_batch": 2,
-  "last_cycle_at": "2026-12-21T08:20:23Z",
-  "known_protocols_count": 53,
-  "newly_added_last_cycle": 0,
+  "total_cycles": 129,
+  "cursor_evm_offset": 84,
+  "cursor_bs_offset": 36,
+  "cursor_query_batch": 3,
+  "last_cycle_at": "2026-12-21T18:34:18Z",
+  "known_protocols_count": 54,
+  "newly_added_last_cycle": 1,
   "ai_llm_enabled": false,
-  "last_agent_brief_ar": "الدورة #128: مسح 392 شبكة + Blockscout + WhatToMine؛ المجموع الصافي: 12 عقد PoW حقيقي + 41 عملة GPU L1 صغيرة + 6 لعبة تعدين (4 بنظام المربعات 5x5 فـ /games).",
+  "last_agent_brief_ar": "الدورة #129: مسح 392 شبكة + Blockscout + WhatToMine؛ النتيجة: 12 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 7 لعبة تعدين (5 بنظام المربعات 5x5) فصفحة /games؛ جديد: +1 (Parano1d (NOID) — GPU L1 PoW).",
   "cycle_logs": [
+    {
+      "scan_id": 129,
+      "timestamp": "2026-12-21T18:34:18Z",
+      "duration_s": 36.6,
+      "evm_chains_scanned": 180,
+      "total_chains_scanned": 392,
+      "matched_in_scan": 51,
+      "newly_registered": 1,
+      "new_names": [
+        "Parano1d (NOID) — GPU L1 PoW"
+      ],
+      "total_registry_size": 54
+    },
     {
       "scan_id": 128,
       "timestamp": "2026-12-21T08:20:23Z",
@@ -439,17 +452,6 @@
       "newly_registered": 0,
       "new_names": [],
       "total_registry_size": 53
-    },
-    {
-      "scan_id": 89,
-      "timestamp": "2026-12-06T22:37:26Z",
-      "duration_s": 60.8,
-      "evm_chains_scanned": 180,
-      "total_chains_scanned": 392,
-      "matched_in_scan": 50,
-      "newly_registered": 0,
-      "new_names": [],
-      "total_registry_size": 53
     }
   ],
   "user_directives": [
@@ -607,22 +609,6 @@
     "mintables.pages.dev"
   ],
   "notifications_queue": [
-    {
-      "id": "alert-26-evm:1:0xf04af3f4e4929f7cd25a751e6149a3318373d4fe",
-      "discovered_at": "2026-11-14T19:36:39Z",
-      "cycle_id": 26,
-      "uid": "evm:1:0xf04af3f4e4929f7cd25a751e6149a3318373d4fe",
-      "protocol_name": "Seasonal Spring (SPRING) — Ethereum PoW",
-      "token_symbol": "ETH",
-      "chain_name": "Ethereum Mainnet",
-      "kind": "mint_tx",
-      "price_usd": "0.001748",
-      "liquidity_usd": 9883.04,
-      "website": "https://seasonaltokens.org/",
-      "dex_url": "https://dexscreener.com/ethereum/0x2b9431d1bb33d0e0635275f68fbd6ac72d8f4342",
-      "explorer_url": "https://etherscan.io/address/0xf04aF3f4E4929F7CD25A751E6149A3318373d4FE",
-      "reported_to_chat": false
-    },
     {
       "id": "alert-26-evm:1:0x4d4f3715050571a447fffa2cd4cf091c7014ca5c",
       "discovered_at": "2026-11-14T19:36:39Z",
@@ -1406,18 +1392,34 @@
       "dex_url": "https://whattomine.com/coins/337",
       "explorer_url": "",
       "reported_to_chat": false
+    },
+    {
+      "id": "alert-129-wtm:gpu:parano1d",
+      "discovered_at": "2026-12-21T18:34:18Z",
+      "cycle_id": 129,
+      "uid": "wtm:gpu:parano1d",
+      "protocol_name": "Parano1d (NOID) — GPU L1 PoW",
+      "token_symbol": "NOID",
+      "chain_name": "Parano1d (Poseidon2b)",
+      "kind": "gpu_pow",
+      "price_usd": 0.12422335,
+      "liquidity_usd": 15000.0,
+      "website": "https://whattomine.com/coins/477",
+      "dex_url": "https://whattomine.com/coins/477",
+      "explorer_url": "",
+      "reported_to_chat": false
     }
   ],
   "sandbox_wallet": "0x5e71a9E84B2F90C11d43a68C9B77F1A02cD4109E",
   "sandbox_sol_wallet": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
   "sandbox_trials_last_cycle": {
-    "tested": 13,
-    "passed": 53,
+    "tested": 14,
+    "passed": 54,
     "simulated_open": 5,
     "onchain_pow_promoted": 0
   },
   "real_pow_onchain_count": 12,
-  "gpu_l1_pow_count": 41,
-  "games_count": 6,
-  "grid_5x5_count": 4
+  "gpu_l1_pow_count": 42,
+  "games_count": 7,
+  "grid_5x5_count": 5
 }
