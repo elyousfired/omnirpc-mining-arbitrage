@@ -1,85 +1,71 @@
 {
   "total_chains_scanned": 392,
   "evm_chains_scanned": 180,
-  "evm_chains_ok": 165,
-  "evm_chains_with_txs": 92,
-  "total_raw_blocks_scanned": 1836,
-  "total_raw_txs_scanned": 13845,
-  "onchain_mining_candidates_found": 2,
+  "evm_chains_ok": 166,
+  "evm_chains_with_txs": 81,
+  "total_raw_blocks_scanned": 1793,
+  "total_raw_txs_scanned": 13192,
+  "onchain_mining_candidates_found": 1,
   "onchain_mining_candidates": [
     {
-      "chain_id": 250,
-      "chain_name": "Fantom Opera",
-      "symbol": "FTM",
-      "address": "0xef4b763385838fffc708000f884026b8c0434275",
-      "tx_count": 3,
-      "unique_callers": 3,
-      "blocks_active": 3,
-      "total_value_native": 0.0,
-      "mint_events_in_window": 266,
-      "top_selectors": [
-        "0x1c560305"
-      ],
-      "decoded_functions": [
-        "claimMintRewardAndShare(address,uint256)"
-      ],
-      "category": "PoW / Hash & Epoch Mining",
-      "detection_reason": "ABI Tokens: claimmintrewardandshare"
-    },
-    {
-      "chain_id": 1,
-      "chain_name": "Ethereum Mainnet",
-      "symbol": "ETH",
-      "address": "0xe957ea0b072910f508dd2009f4acb7238c308e29",
-      "tx_count": 2,
-      "unique_callers": 1,
-      "blocks_active": 2,
+      "chain_id": 15,
+      "chain_name": "Diode Prenet",
+      "symbol": "DIODE",
+      "address": "0x5000000000000000000000000000000000000000",
+      "tx_count": 10,
+      "unique_callers": 6,
+      "blocks_active": 10,
       "total_value_native": 0.0,
       "mint_events_in_window": 1,
       "top_selectors": [
-        "0x4d474898"
+        "0x83d8a80f"
       ],
       "decoded_functions": [
-        "mine(uint256)"
+        "blockReward(uint256,uint256)"
       ],
       "category": "PoW / Hash & Epoch Mining",
-      "detection_reason": "ABI Tokens: mine"
+      "detection_reason": "ABI Tokens: blockreward"
     }
   ],
   "solana_direct_scan": {
     "ok": true,
     "slots_scanned": 8,
-    "txs_scanned": 2322,
+    "txs_scanned": 3303,
     "top_active_programs": [
       {
         "program_id": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
-        "calls": 411,
-        "unique_signers": 157,
+        "calls": 432,
+        "unique_signers": 255,
         "mint_or_mine_logs": 0,
         "matched_signals": []
       },
       {
         "program_id": "L2TExMFKdjpN9kozasaurPirfHy9P8sbXoAN1qA3S95",
-        "calls": 348,
-        "unique_signers": 11,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "EtrnLzgbS7nMMy5fbD42kXiUzGg8XQzJ972Xtk1cjWih",
-        "calls": 171,
-        "unique_signers": 12,
+        "calls": 340,
+        "unique_signers": 10,
         "mint_or_mine_logs": 0,
         "matched_signals": []
       },
       {
         "program_id": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
-        "calls": 171,
-        "unique_signers": 33,
-        "mint_or_mine_logs": 2,
-        "matched_signals": [
-          "mintto"
-        ]
+        "calls": 276,
+        "unique_signers": 48,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
+      },
+      {
+        "program_id": "EtrnLzgbS7nMMy5fbD42kXiUzGg8XQzJ972Xtk1cjWih",
+        "calls": 133,
+        "unique_signers": 8,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
+      },
+      {
+        "program_id": "GcKJeQNPbM1TmLo5EYj3bLanbnHWHgvTZjfbzK5VgjNc",
+        "calls": 120,
+        "unique_signers": 2,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
       },
       {
         "program_id": "W1LDCARDa67SPBG7TFpQivHnEZXRtxCFP13ysEd1bWR",
@@ -89,111 +75,69 @@
         "matched_signals": []
       },
       {
+        "program_id": "HiP3dRdEbzPETVLrwu7Mht6G3XQkPVF6dUgXtDFeiRvH",
+        "calls": 68,
+        "unique_signers": 3,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
+      },
+      {
+        "program_id": "DiabLokxisGR8P4Qqp2QL6PmBhhVsdzPstCE4WoLxc5z",
+        "calls": 52,
+        "unique_signers": 4,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
+      },
+      {
+        "program_id": "Prism8hsRo6Ww5jiN5Zeh3YDPLZHqHduCPSAV7JF7qv",
+        "calls": 46,
+        "unique_signers": 2,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
+      },
+      {
+        "program_id": "MEViEnscUm6tsQRoGd9h6nLQaQspKj7DB2M5FwM3Xvz",
+        "calls": 46,
+        "unique_signers": 3,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
+      },
+      {
         "program_id": "BiSoNHVpsVZW2F7rx2eQ59yQwKxzU5NvBcmKshCSUypi",
-        "calls": 65,
-        "unique_signers": 2,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
-        "calls": 64,
-        "unique_signers": 28,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "GcKJeQNPbM1TmLo5EYj3bLanbnHWHgvTZjfbzK5VgjNc",
-        "calls": 59,
-        "unique_signers": 2,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "HBVw6bZtcCaezhcBrmfyXBSBRWCdv72271xQ4GPvms2z",
-        "calls": 58,
+        "calls": 46,
         "unique_signers": 3,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "9H6tua7jkLhdm3w8BvgpTn5LZNU7g4ZynDmCiNN3q6Rp",
-        "calls": 37,
-        "unique_signers": 5,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "jupgfSgfuAXv4B6R2Uxu85Z1qdzgju79s6MfZekN6XS",
-        "calls": 34,
-        "unique_signers": 4,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
-        "calls": 33,
-        "unique_signers": 8,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "5WoHFfKRctqySZBoXeR3e1kb2T5yQQedmRxoPmUgEuFd",
-        "calls": 33,
-        "unique_signers": 5,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
-        "calls": 32,
-        "unique_signers": 30,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "dPro1D5wiqnGMH8vMDG23jh35btTHoWdyqXjqkqxe8n",
-        "calls": 32,
-        "unique_signers": 3,
-        "mint_or_mine_logs": 26,
-        "matched_signals": [
-          "mintto"
-        ]
-      },
-      {
-        "program_id": "hydHwdP54fiTbJ5QXuKDLZFLY5m8pqx15RSmWcL1yAJ",
-        "calls": 32,
-        "unique_signers": 2,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "FLiNTXPwppyoJabCoxc2uiiRygAHpmMXajiDXo2Ub1z",
-        "calls": 31,
-        "unique_signers": 4,
         "mint_or_mine_logs": 0,
         "matched_signals": []
       },
       {
         "program_id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
-        "calls": 30,
-        "unique_signers": 15,
+        "calls": 43,
+        "unique_signers": 26,
         "mint_or_mine_logs": 0,
         "matched_signals": []
       },
       {
-        "program_id": "Archer8kgiavM61GyusMzaaS2ft5sALtNsD1HxkUPMhy",
-        "calls": 27,
+        "program_id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+        "calls": 43,
+        "unique_signers": 30,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
+      },
+      {
+        "program_id": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG",
+        "calls": 40,
+        "unique_signers": 38,
+        "mint_or_mine_logs": 0,
+        "matched_signals": []
+      },
+      {
+        "program_id": "dPro1D5wiqnGMH8vMDG23jh35btTHoWdyqXjqkqxe8n",
+        "calls": 40,
         "unique_signers": 5,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
-      },
-      {
-        "program_id": "FLASHX8DrLbgeR8FcfNV1F5krxYcYMUdBkrP1EPBtxB9",
-        "calls": 24,
-        "unique_signers": 16,
-        "mint_or_mine_logs": 0,
-        "matched_signals": []
+        "mint_or_mine_logs": 28,
+        "matched_signals": [
+          "mintto"
+        ]
       }
     ]
   },
@@ -207,42 +151,57 @@
     "txs_scanned": 80,
     "top_move_calls": [
       {
-        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::admin_apis::update_mark_for_composite_chainlink",
-        "count": 20,
+        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_entry::place_bulk_orders_to_subaccount_with_repricing",
+        "count": 25,
         "unique_senders": 1
       },
       {
-        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_entry::place_bulk_orders_to_subaccount_with_repricing",
-        "count": 10,
+        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::admin_apis::update_mark_for_composite_chainlink",
+        "count": 11,
         "unique_senders": 1
       },
       {
         "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::admin_apis::update_mark_with_blended_chainlink_feeds",
-        "count": 8,
+        "count": 6,
         "unique_senders": 1
-      },
-      {
-        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_entry::cancel_client_order_to_subaccount",
-        "count": 4,
-        "unique_senders": 1
-      },
-      {
-        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_entry::place_order_to_subaccount",
-        "count": 3,
-        "unique_senders": 3
       },
       {
         "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::public_apis::process_perp_market_pending_requests",
+        "count": 4,
+        "unique_senders": 2
+      },
+      {
+        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_spot_entry::place_spot_bulk_order_to_subaccount",
         "count": 2,
         "unique_senders": 1
       },
       {
-        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_entry::place_tp_sl_order_for_position",
+        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_entry::cancel_client_order_to_subaccount",
+        "count": 2,
+        "unique_senders": 1
+      },
+      {
+        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::admin_apis::update_secondary_asset_oracle",
         "count": 1,
         "unique_senders": 1
       },
       {
-        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_entry::place_bulk_orders_to_subaccount",
+        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_spot_entry::process_spot_pending_requests",
+        "count": 1,
+        "unique_senders": 1
+      },
+      {
+        "target": "0x1::aptos_account::transfer",
+        "count": 1,
+        "unique_senders": 1
+      },
+      {
+        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::public_apis::process_perp_collateral_withdrawals",
+        "count": 1,
+        "unique_senders": 1
+      },
+      {
+        "target": "0x50ead22afd6ffd9769e3b3d6e0e64a2a350d68e8b102c4e72e33d0b8cfdfdb06::dex_accounts_entry::place_order_to_subaccount",
         "count": 1,
         "unique_senders": 1
       }
@@ -256,36 +215,36 @@
   },
   "ton_direct_scan": {
     "ok": true,
-    "masterchain_seqno": 113436639,
-    "txs_scanned": 20,
+    "masterchain_seqno": 113508206,
+    "txs_scanned": 7,
     "candidates": []
   },
   "cosmos_candidates": [],
   "cosmos_summary": {
     "cosmos_scanned": 131,
     "cosmos_ok": 124,
-    "cosmos_txs": 191
+    "cosmos_txs": 173
   },
   "substrate_summary": {
     "substrate_scanned": 73,
     "substrate_ok": 69,
-    "substrate_extrinsics": 316
+    "substrate_extrinsics": 672
   },
   "pow_l1_summary": {
     "pow_l1_ok": 3,
     "chains": [
       {
         "chain": "Bitcoin",
-        "height": 981145,
-        "txs": 3782
+        "height": 981191,
+        "txs": 6793
       },
       {
         "chain": "Kaspa",
-        "daa_score": "625066003"
+        "daa_score": "625356660"
       },
       {
         "chain": "Ergo",
-        "height": 1943670
+        "height": 1943896
       }
     ]
   },
@@ -293,645 +252,568 @@
     {
       "chain_id": 167000,
       "name": "Taiko",
-      "block": 15641528,
+      "block": 15656052,
       "txs": 10,
       "mint_tokens": 0
     },
     {
       "chain_id": 8453,
       "name": "Base",
-      "block": 73687050,
-      "txs": 227,
-      "mint_tokens": 6
+      "block": 73832316,
+      "txs": 296,
+      "mint_tokens": 7
     },
     {
       "chain_id": 43114,
       "name": "Avalanche C-Chain",
-      "block": 103782100,
-      "txs": 27,
+      "block": 103813642,
+      "txs": 25,
       "mint_tokens": 1
     },
     {
       "chain_id": 42220,
       "name": "Celo Mainnet",
-      "block": 86027029,
-      "txs": 152,
-      "mint_tokens": 4
+      "block": 86056081,
+      "txs": 132,
+      "mint_tokens": 1
     },
     {
       "chain_id": 137,
       "name": "Polygon Mainnet",
-      "block": 99481507,
-      "txs": 832,
-      "mint_tokens": 4
+      "block": 99500875,
+      "txs": 931,
+      "mint_tokens": 6
     },
     {
       "chain_id": 80094,
       "name": "Berachain",
-      "block": 30456534,
-      "txs": 50,
-      "mint_tokens": 2
+      "block": 30471060,
+      "txs": 53,
+      "mint_tokens": 1
     },
     {
       "chain_id": 59144,
       "name": "Linea",
-      "block": 32959644,
+      "block": 32962669,
       "txs": 13,
       "mint_tokens": 0
     },
     {
       "chain_id": 1,
       "name": "Ethereum Mainnet",
-      "block": 26684714,
-      "txs": 2279,
-      "mint_tokens": 28
+      "block": 26687132,
+      "txs": 2463,
+      "mint_tokens": 24
     },
     {
       "chain_id": 42161,
       "name": "Arbitrum One",
-      "block": 535612786,
-      "txs": 63,
-      "mint_tokens": 0
+      "block": 535718362,
+      "txs": 34,
+      "mint_tokens": 1
     },
     {
       "chain_id": 56,
       "name": "BNB Smart Chain Mainnet",
-      "block": 140800144,
-      "txs": 1251,
-      "mint_tokens": 19
+      "block": 140864666,
+      "txs": 822,
+      "mint_tokens": 12
     },
     {
       "chain_id": 57073,
       "name": "Ink",
-      "block": 64429376,
-      "txs": 622,
-      "mint_tokens": 2
+      "block": 64458428,
+      "txs": 1065,
+      "mint_tokens": 3
     },
     {
       "chain_id": 5000,
       "name": "Mantle",
-      "block": 104898737,
-      "txs": 13,
+      "block": 104913263,
+      "txs": 10,
       "mint_tokens": 0
     },
     {
       "chain_id": 534352,
       "name": "Scroll",
-      "block": 37050744,
-      "txs": 1,
+      "block": 37065270,
+      "txs": 5,
       "mint_tokens": 0
     },
     {
       "chain_id": 143,
       "name": "Monad",
-      "block": 132965388,
+      "block": 133061664,
       "txs": 119,
       "mint_tokens": 1
     },
     {
       "chain_id": 146,
       "name": "Sonic Mainnet",
-      "block": 84450057,
-      "txs": 41,
+      "block": 84465541,
+      "txs": 8,
       "mint_tokens": 0
     },
     {
       "chain_id": 61,
       "name": "Ethereum Classic",
-      "block": 25974573,
-      "txs": 20,
+      "block": 25976773,
+      "txs": 5,
       "mint_tokens": 0
     },
     {
       "chain_id": 130,
       "name": "Unichain",
-      "block": 67179428,
-      "txs": 372,
+      "block": 67208479,
+      "txs": 120,
       "mint_tokens": 0
     },
     {
       "chain_id": 252,
       "name": "Fraxtal",
-      "block": 45558538,
-      "txs": 207,
+      "block": 45573064,
+      "txs": 232,
       "mint_tokens": 0
     },
     {
       "chain_id": 999,
       "name": "HyperEVM Mainnet",
-      "block": 54565068,
-      "txs": 98,
-      "mint_tokens": 2
+      "block": 54594604,
+      "txs": 28,
+      "mint_tokens": 3
     },
     {
       "chain_id": 1116,
       "name": "Core Blockchain Mainnet",
-      "block": 41537505,
+      "block": 41547190,
       "txs": 12,
       "mint_tokens": 0
     },
     {
       "chain_id": 10,
       "name": "OP Mainnet",
-      "block": 161164505,
-      "txs": 744,
-      "mint_tokens": 4
+      "block": 161179031,
+      "txs": 578,
+      "mint_tokens": 1
     },
     {
       "chain_id": 1088,
       "name": "Metis Andromeda Mainnet",
-      "block": 23568007,
-      "txs": 26,
-      "mint_tokens": 4
+      "block": 23570570,
+      "txs": 12,
+      "mint_tokens": 0
     },
     {
       "chain_id": 14,
       "name": "Flare Mainnet",
-      "block": 77407928,
-      "txs": 113,
-      "mint_tokens": 2
+      "block": 77430161,
+      "txs": 29,
+      "mint_tokens": 1
     },
     {
       "chain_id": 369,
       "name": "PulseChain",
-      "block": 28370641,
-      "txs": 1788,
+      "block": 28373470,
+      "txs": 744,
       "mint_tokens": 0
     },
     {
       "chain_id": 100,
       "name": "Gnosis",
-      "block": 49916905,
-      "txs": 720,
-      "mint_tokens": 22
+      "block": 49922558,
+      "txs": 791,
+      "mint_tokens": 9
     },
     {
       "chain_id": 2741,
       "name": "Abstract",
-      "block": 90362248,
+      "block": 90363432,
       "txs": 10,
       "mint_tokens": 0
     },
     {
       "chain_id": 360,
       "name": "Shape",
-      "block": 38091658,
+      "block": 38106184,
       "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 1030,
-      "name": "Conflux eSpace",
-      "block": 162999595,
-      "txs": 1,
       "mint_tokens": 0
     },
     {
       "chain_id": 25,
       "name": "Cronos Mainnet",
-      "block": 113411863,
-      "txs": 1,
-      "mint_tokens": 0
+      "block": 113469458,
+      "txs": 2,
+      "mint_tokens": 1
     },
     {
       "chain_id": 19,
       "name": "Songbird Canary-Network",
-      "block": 140877548,
-      "txs": 20,
+      "block": 140905147,
+      "txs": 12,
       "mint_tokens": 0
     },
     {
       "chain_id": 30,
       "name": "Rootstock Mainnet",
-      "block": 9517788,
-      "txs": 29,
+      "block": 9518704,
+      "txs": 22,
       "mint_tokens": 0
     },
     {
-      "chain_id": 33979,
-      "name": "Funki",
-      "block": 38358346,
+      "chain_id": 1514,
+      "name": "Data Network",
+      "block": 20818218,
+      "txs": 120,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1425,
+      "name": "ONINO Mainnet",
+      "block": 42904067,
       "txs": 10,
       "mint_tokens": 0
     },
     {
-      "chain_id": 381931,
-      "name": "Metal C-Chain",
-      "block": 73894,
-      "txs": 5,
+      "chain_id": 1727,
+      "name": "Ethpar Mainnet",
+      "block": 26506058,
+      "txs": 186,
       "mint_tokens": 0
     },
     {
-      "chain_id": 97453,
-      "name": "Sidra Chain",
-      "block": 39122087,
-      "txs": 12,
-      "mint_tokens": 1
-    },
-    {
-      "chain_id": 973164827,
-      "name": "MobileNode Chain",
-      "block": 2271699,
-      "txs": 3,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 3377,
-      "name": "Tajir Chain",
-      "block": 5696403,
+      "chain_id": 55378,
+      "name": "DUST Mainnet",
+      "block": 12136876,
       "txs": 10,
       "mint_tokens": 0
     },
     {
-      "chain_id": 1394,
-      "name": "Midpoint Cross",
-      "block": 33857,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 20010,
-      "name": "Mandala Chain",
-      "block": 19207,
-      "txs": 20,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 97741,
-      "name": "Pepe Unchained V2",
-      "block": 10604936,
-      "txs": 20,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 96369,
-      "name": "Lux Mainnet",
-      "block": 1089778,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 57,
-      "name": "Syscoin Mainnet",
-      "block": 1046704,
+      "chain_id": 4613,
+      "name": "VERY Mainnet",
+      "block": 6694838,
       "txs": 1,
       "mint_tokens": 0
     },
     {
-      "chain_id": 8921,
-      "name": "Algen Layer2",
-      "block": 41476363,
-      "txs": 537,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 2786,
-      "name": "Apertum",
-      "block": 17235385,
-      "txs": 21,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 250,
-      "name": "Fantom Opera",
-      "block": 124485576,
-      "txs": 11,
-      "mint_tokens": 1
-    },
-    {
-      "chain_id": 47763,
-      "name": "Neo X Mainnet",
-      "block": 8670996,
-      "txs": 2,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 62124,
-      "name": "FractalAI",
-      "block": 3299288,
-      "txs": 1,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 224433,
-      "name": "CONET Cancun",
-      "block": 2690184,
-      "txs": 16,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 698,
-      "name": "Matchain",
-      "block": 189241973,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 224400,
-      "name": "CONET Mainnet",
-      "block": 2690184,
-      "txs": 16,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 246,
-      "name": "Energy Web Chain",
-      "block": 44292053,
-      "txs": 3,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 81224,
-      "name": "Codex",
-      "block": 34514862,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 963369,
-      "name": "AVI Coin",
-      "block": 30523,
-      "txs": 8,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 21211,
-      "name": "1Money Sidechain Mainnet",
-      "block": 1475951,
-      "txs": 8,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 1750,
-      "name": "Metal L2",
-      "block": 43182138,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 254,
-      "name": "Swan Chain Mainnet",
-      "block": 15857515,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 68414,
-      "name": "Henesys",
-      "block": 23659452,
-      "txs": 17,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 69000,
-      "name": "Animechain Mainnet",
-      "block": 808087,
-      "txs": 20,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 463,
-      "name": "Areum Network Mainnet",
-      "block": 27489538,
-      "txs": 11,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 6122,
-      "name": "Tea Mainnet",
-      "block": 9081234,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 3343,
-      "name": "Edge",
-      "block": 898513,
-      "txs": 20,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 1231,
-      "name": "Ultron Mainnet",
-      "block": 56860963,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 1625,
-      "name": "Gravity Alpha Mainnet",
-      "block": 80583804,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 7979,
-      "name": "DOS Chain",
-      "block": 191,
-      "txs": 10,
-      "mint_tokens": 2
-    },
-    {
-      "chain_id": 62606,
-      "name": "Apollo Mainnet",
-      "block": 14780504,
-      "txs": 1,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 9,
-      "name": "Quai Network Mainnet",
-      "block": 11716983,
+      "chain_id": 80451,
+      "name": "Geo Genesis",
+      "block": 17271,
       "txs": 25,
       "mint_tokens": 0
     },
     {
-      "chain_id": 8,
-      "name": "c8ntinuum",
-      "block": 2519360,
-      "txs": 2,
-      "mint_tokens": 0
+      "chain_id": 13863860,
+      "name": "Symbiosis",
+      "block": 557485,
+      "txs": 20,
+      "mint_tokens": 6
     },
     {
-      "chain_id": 321,
-      "name": "KCC Mainnet",
-      "block": 58460706,
-      "txs": 1,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 480,
-      "name": "World Chain",
-      "block": 39296077,
-      "txs": 62,
-      "mint_tokens": 5
-    },
-    {
-      "chain_id": 3210,
-      "name": "AVI OS",
-      "block": 18547,
-      "txs": 5,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 685689,
-      "name": "Gensyn Mainnet",
-      "block": 19605817,
+      "chain_id": 1380996178,
+      "name": "RaptorChain",
+      "block": 371,
       "txs": 10,
       "mint_tokens": 0
     },
     {
-      "chain_id": 99901,
-      "name": "Elysium",
-      "block": 29280870,
-      "txs": 43,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 123,
-      "name": "Fuse Sparknet",
-      "block": 31906898,
-      "txs": 1,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 13600000,
-      "name": "Humanity",
-      "block": 95902,
+      "chain_id": 1155,
+      "name": "Intuition Mainnet",
+      "block": 12844756,
       "txs": 20,
       "mint_tokens": 0
     },
     {
-      "chain_id": 315,
-      "name": "WorldEcoMoney",
-      "block": 9268397,
-      "txs": 10,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 80069,
-      "name": "Berachain Bepolia",
-      "block": 29527391,
-      "txs": 10,
+      "chain_id": 15,
+      "name": "Diode Prenet",
+      "block": 12016438,
+      "txs": 11,
       "mint_tokens": 1
     },
     {
-      "chain_id": 7200,
-      "name": "exSat Mainnet",
-      "block": 69467315,
-      "txs": 1,
+      "chain_id": 1672,
+      "name": "Pharos Mainnet",
+      "block": 26285063,
+      "txs": 8,
       "mint_tokens": 0
     },
     {
-      "chain_id": 173,
-      "name": "ENI Mainnet",
-      "block": 47378291,
-      "txs": 2,
+      "chain_id": 123354377739506,
+      "name": "STRATO Mainnet",
+      "block": 1132367,
+      "txs": 18,
+      "mint_tokens": 2
+    },
+    {
+      "chain_id": 1213549903,
+      "name": "Mirasmanda",
+      "block": 2316773,
+      "txs": 4,
       "mint_tokens": 0
     },
     {
-      "chain_id": 19998,
-      "name": "SuperAIChain Mainnet",
-      "block": 23056200,
+      "chain_id": 4278608,
+      "name": "Arcadia Mainnet",
+      "block": 28303013,
+      "txs": 54,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 227,
+      "name": "Prom",
+      "block": 11078470,
       "txs": 7,
       "mint_tokens": 0
     },
     {
-      "chain_id": 12082025,
-      "name": "ONFA Chain Mainnet",
-      "block": 18356007,
-      "txs": 71,
-      "mint_tokens": 1
-    },
-    {
-      "chain_id": 1482601649,
-      "name": "SKALE Nebula Hub",
-      "block": 56893010,
-      "txs": 37,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 7341,
-      "name": "Shyft Mainnet",
-      "block": 21774120,
+      "chain_id": 330844,
+      "name": "TTcoin Smart Chain Mainnet",
+      "block": 23425320,
       "txs": 1,
       "mint_tokens": 0
     },
     {
-      "chain_id": 2818,
-      "name": "Morph",
-      "block": 31792030,
-      "txs": 5,
+      "chain_id": 4352,
+      "name": "MemeCore",
+      "block": 8783981,
+      "txs": 15,
       "mint_tokens": 0
     },
     {
-      "chain_id": 5680,
-      "name": "SCDO Shard0",
-      "block": 580343,
-      "txs": 3,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 4370,
-      "name": "ILITY Mainnet",
-      "block": 6954990,
-      "txs": 1,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 207,
-      "name": "VinuChain",
-      "block": 15698693,
-      "txs": 26,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 96,
-      "name": "KUB Mainnet",
-      "block": 38096315,
-      "txs": 22,
-      "mint_tokens": 2
-    },
-    {
-      "chain_id": 1612,
-      "name": "OpenLedger Mainnet",
-      "block": 22947668,
+      "chain_id": 2035,
+      "name": "Phala Network",
+      "block": 6356960,
       "txs": 10,
       "mint_tokens": 0
     },
     {
-      "chain_id": 383414847825,
-      "name": "Zeniq",
-      "block": 42333740,
-      "txs": 42,
-      "mint_tokens": 8
+      "chain_id": 22776,
+      "name": "MAP Protocol",
+      "block": 27670575,
+      "txs": 2,
+      "mint_tokens": 0
     },
     {
-      "chain_id": 3666,
-      "name": "Jouleverse",
-      "block": 8856609,
+      "chain_id": 75512,
+      "name": "GEEK Verse Mainnet",
+      "block": 16314420,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 17217,
+      "name": "KONET Mainnet",
+      "block": 8252523,
+      "txs": 8,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 18896214,
+      "name": "Crynux on Base",
+      "block": 11607,
+      "txs": 20,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 10088,
+      "name": "Gate Layer",
+      "block": 39873646,
+      "txs": 15,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1319,
+      "name": "AIA Mainnet",
+      "block": 56967273,
+      "txs": 5,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 853211,
+      "name": "Testethiq",
+      "block": 16524767,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 482120,
+      "name": "Bitcoin Swap",
+      "block": 1565855,
+      "txs": 4,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 2999,
+      "name": "BitYuan Mainnet",
+      "block": 49029650,
+      "txs": 22,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 20181205,
+      "name": "quarkblockchain",
+      "block": 38411539,
+      "txs": 10,
+      "mint_tokens": 2
+    },
+    {
+      "chain_id": 5734951,
+      "name": "Jovay Mainnet",
+      "block": 15473554,
       "txs": 1,
       "mint_tokens": 0
     },
     {
-      "chain_id": 10241024,
-      "name": "AlienX Mainnet",
-      "block": 2379058,
+      "chain_id": 42766,
+      "name": "ZKFair Mainnet",
+      "block": 29988395,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1006,
+      "name": "LemonChain",
+      "block": 1830097,
+      "txs": 9,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 6880,
+      "name": "MTT Network",
+      "block": 23836104,
+      "txs": 21,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 20240603,
+      "name": "DBK Chain",
+      "block": 40247755,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 612055,
+      "name": "ONE Chain Mainnet",
+      "block": 52481557,
+      "txs": 23,
+      "mint_tokens": 1
+    },
+    {
+      "chain_id": 1868,
+      "name": "Soneium",
+      "block": 32411046,
+      "txs": 15,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1983,
+      "name": "Krown Mainnet",
+      "block": 2489647,
+      "txs": 7,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 81,
+      "name": "Japan Open Chain Mainnet",
+      "block": 27652446,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 3111,
+      "name": "Alpha Chain Mainnet",
+      "block": 13504220,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 3999,
+      "name": "YuanChain Mainnet",
+      "block": 158620426,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1475,
+      "name": "CRYMAD Chain",
+      "block": 10940419,
+      "txs": 39,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 6666665,
+      "name": "Safe(AnWang) Mainnet",
+      "block": 1741028,
+      "txs": 48,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 182,
+      "name": "IOST Mainnet",
+      "block": 172122079,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 291,
+      "name": "Orderly Mainnet",
+      "block": 50674310,
+      "txs": 12,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1000001,
+      "name": "WebChain ETK",
+      "block": 19182,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 22052002,
+      "name": "Excelon Mainnet",
+      "block": 34863412,
+      "txs": 2,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1555,
+      "name": "Datacore Smart Chain",
+      "block": 5934604,
+      "txs": 1,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1875,
+      "name": "Whitechain",
+      "block": 55934376,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 787878,
+      "name": "WANNA Chain",
+      "block": 3730977,
+      "txs": 10,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 1480,
+      "name": "Vana",
+      "block": 11556512,
+      "txs": 97,
+      "mint_tokens": 0
+    },
+    {
+      "chain_id": 42424242,
+      "name": "GenLayer Mainnet",
+      "block": 56834,
       "txs": 20,
       "mint_tokens": 0
     },
     {
-      "chain_id": 7771777,
-      "name": "VALYGO Smartchain",
-      "block": 11153,
-      "txs": 30,
-      "mint_tokens": 0
-    },
-    {
-      "chain_id": 1247,
-      "name": "Miracle Chain Mainnet",
-      "block": 1848124,
-      "txs": 20,
+      "chain_id": 2110,
+      "name": "Parallax",
+      "block": 69517,
+      "txs": 15,
       "mint_tokens": 0
     }
   ]
