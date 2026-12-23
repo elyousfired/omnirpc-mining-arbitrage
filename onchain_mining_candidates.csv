@@ -1,3 +1,2 @@
 ﻿chain_id,chain_name,symbol,address,tx_count,unique_callers,blocks_active,total_value_native,mint_events_in_window,decoded_functions,detection_reason
-250,Fantom Opera,FTM,0xef4b763385838fffc708000f884026b8c0434275,3,3,3,0.0,6,"claimMintRewardAndShare(address,uint256)",ABI Tokens: claimmintrewardandshare
-963369,AVI Coin,AVI,0x280c991a4d4608df91e71bcb4bcc76188e72cf9a,3,2,2,0.0,0,"commitBatches((uint64,bytes32,uint64,uint256,bytes32,bytes32,uint256,bytes32),(uint64,uint64,uint64,bytes32,uint256,bytes32,bytes32,bytes32,bytes,bytes)[]), proveBatches((uint64,bytes32,uint64,uint256,bytes32,bytes32,uint256,bytes32),(uint64,bytes32,uint64,uint256,bytes32,bytes32,uint256,bytes32)[],(uint256[],uint256[])), executeBatches((uint64,bytes32,uint64,uint256,bytes32,bytes32,uint256,bytes32)[])",ABI Tokens: prove
+15,Diode Prenet,DIODE,0x5000000000000000000000000000000000000000,10,5,10,0.0,1,"blockReward(uint256,uint256)",ABI Tokens: blockreward
