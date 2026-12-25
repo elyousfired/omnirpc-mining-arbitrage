@@ -1,16 +1,27 @@
 {
   "agent_name": "OmniRPC Autonomous Mining Agent",
   "version": "3.0",
-  "total_cycles": 141,
-  "cursor_evm_offset": 90,
-  "cursor_bs_offset": 52,
-  "cursor_query_batch": 3,
-  "last_cycle_at": "2026-12-24T21:54:08Z",
+  "total_cycles": 142,
+  "cursor_evm_offset": 240,
+  "cursor_bs_offset": 87,
+  "cursor_query_batch": 0,
+  "last_cycle_at": "2026-12-25T02:06:13Z",
   "known_protocols_count": 54,
   "newly_added_last_cycle": 0,
   "ai_llm_enabled": false,
-  "last_agent_brief_ar": "الدورة #141: مسح 392 شبكة + Blockscout + WhatToMine؛ المجموع الصافي: 12 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 6 لعبة تعدين (4 بنظام المربعات 5x5 فـ /games).",
+  "last_agent_brief_ar": "الدورة #142: مسح 392 شبكة + Blockscout + WhatToMine؛ المجموع الصافي: 12 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 6 لعبة تعدين (4 بنظام المربعات 5x5 فـ /games).",
   "cycle_logs": [
+    {
+      "scan_id": 142,
+      "timestamp": "2026-12-25T02:06:13Z",
+      "duration_s": 44.9,
+      "evm_chains_scanned": 180,
+      "total_chains_scanned": 392,
+      "matched_in_scan": 51,
+      "newly_registered": 0,
+      "new_names": [],
+      "total_registry_size": 54
+    },
     {
       "scan_id": 141,
       "timestamp": "2026-12-24T21:54:08Z",
@@ -438,17 +449,6 @@
       "evm_chains_scanned": 180,
       "total_chains_scanned": 392,
       "matched_in_scan": 49,
-      "newly_registered": 0,
-      "new_names": [],
-      "total_registry_size": 53
-    },
-    {
-      "scan_id": 102,
-      "timestamp": "2026-12-14T00:41:10Z",
-      "duration_s": 59.8,
-      "evm_chains_scanned": 180,
-      "total_chains_scanned": 392,
-      "matched_in_scan": 50,
       "newly_registered": 0,
       "new_names": [],
       "total_registry_size": 53
