@@ -1,4 +1,4 @@
 ﻿chain_id,chain_name,symbol,address,tx_count,unique_callers,blocks_active,total_value_native,mint_events_in_window,decoded_functions,detection_reason
 1,Ethereum Mainnet,ETH,0xe957ea0b072910f508dd2009f4acb7238c308e29,1,1,1,0.0,2,mine(uint256),ABI Tokens: mine
-15,Diode Prenet,DIODE,0x5000000000000000000000000000000000000000,10,6,10,0.0,1,"blockReward(uint256,uint256)",ABI Tokens: blockreward
 8453,Base,ETH,0x12577cf0d8a07363224d6909c54c056a183e13b3,1,1,1,0.0,1,"mine(uint256,string,uint256)",ABI Tokens: mine
+314,Filecoin - Mainnet,FIL,0xbadd0b92c1c71d02e7d520f64c0876538fa2557f,10,5,5,0.00114,0,"provePossession(uint256,(bytes32,bytes32[])[]), nextProvingPeriod(uint256,uint256,bytes), addPieces(uint256,address,(bytes)[],bytes)","ABI Tokens: prove, provepossession"
