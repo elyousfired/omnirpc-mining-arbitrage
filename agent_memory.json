@@ -1,16 +1,29 @@
 {
   "agent_name": "OmniRPC Autonomous Mining Agent",
   "version": "3.0",
-  "total_cycles": 145,
-  "cursor_evm_offset": 92,
-  "cursor_bs_offset": 80,
-  "cursor_query_batch": 3,
-  "last_cycle_at": "2026-12-25T21:54:37Z",
-  "known_protocols_count": 54,
-  "newly_added_last_cycle": 0,
+  "total_cycles": 146,
+  "cursor_evm_offset": 242,
+  "cursor_bs_offset": 3,
+  "cursor_query_batch": 0,
+  "last_cycle_at": "2026-12-26T02:00:36Z",
+  "known_protocols_count": 55,
+  "newly_added_last_cycle": 1,
   "ai_llm_enabled": false,
-  "last_agent_brief_ar": "الدورة #145: مسح 392 شبكة + Blockscout + WhatToMine؛ المجموع الصافي: 12 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 7 لعبة تعدين (5 بنظام المربعات 5x5 فـ /games).",
+  "last_agent_brief_ar": "الدورة #146: مسح 392 شبكة + Blockscout + WhatToMine؛ النتيجة: 13 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 7 لعبة تعدين (5 بنظام المربعات 5x5) فصفحة /games؛ جديد: +1 (Solana Program 9mV4WUuk...).",
   "cycle_logs": [
+    {
+      "scan_id": 146,
+      "timestamp": "2026-12-26T02:00:36Z",
+      "duration_s": 65.3,
+      "evm_chains_scanned": 180,
+      "total_chains_scanned": 392,
+      "matched_in_scan": 52,
+      "newly_registered": 1,
+      "new_names": [
+        "Solana Program 9mV4WUuk..."
+      ],
+      "total_registry_size": 55
+    },
     {
       "scan_id": 145,
       "timestamp": "2026-12-25T21:54:37Z",
@@ -441,17 +454,6 @@
       "newly_registered": 0,
       "new_names": [],
       "total_registry_size": 53
-    },
-    {
-      "scan_id": 106,
-      "timestamp": "2026-12-16T17:45:37Z",
-      "duration_s": 40.9,
-      "evm_chains_scanned": 180,
-      "total_chains_scanned": 392,
-      "matched_in_scan": 50,
-      "newly_registered": 0,
-      "new_names": [],
-      "total_registry_size": 53
     }
   ],
   "user_directives": [
@@ -609,22 +611,6 @@
     "mintables.pages.dev"
   ],
   "notifications_queue": [
-    {
-      "id": "alert-26-evm:1:0x4d4f3715050571a447fffa2cd4cf091c7014ca5c",
-      "discovered_at": "2026-11-14T19:36:39Z",
-      "cycle_id": 26,
-      "uid": "evm:1:0x4d4f3715050571a447fffa2cd4cf091c7014ca5c",
-      "protocol_name": "Seasonal Summer (SUMMER) — Ethereum PoW",
-      "token_symbol": "ETH",
-      "chain_name": "Ethereum Mainnet",
-      "kind": "mint_tx",
-      "price_usd": "0.001472",
-      "liquidity_usd": 12.85,
-      "website": "https://seasonaltokens.org/",
-      "dex_url": "https://dexscreener.com/ethereum/0xdf9c99bf301e4c512c4a6643e3fde550d8d14344",
-      "explorer_url": "https://etherscan.io/address/0x4D4f3715050571A447FfFa2Cd4Cf091C7014CA5c",
-      "reported_to_chat": false
-    },
     {
       "id": "alert-26-evm:1:0x4c3bae16c79c30eeb1004fb03c878d89695e3a99",
       "discovered_at": "2026-11-14T19:36:39Z",
@@ -1408,17 +1394,33 @@
       "dex_url": "https://whattomine.com/coins/477",
       "explorer_url": "",
       "reported_to_chat": false
+    },
+    {
+      "id": "alert-146-solana:9mv4wuukvsva5wycyw4veo34cndif44sh3ji65jndvh5",
+      "discovered_at": "2026-12-26T02:00:36Z",
+      "cycle_id": 146,
+      "uid": "solana:9mv4wuukvsva5wycyw4veo34cndif44sh3ji65jndvh5",
+      "protocol_name": "Solana Program 9mV4WUuk...",
+      "token_symbol": "SOL",
+      "chain_name": "Solana",
+      "kind": "mint_tx",
+      "price_usd": "0.03120",
+      "liquidity_usd": 459926.81,
+      "website": "https://elephant.money/trunk",
+      "dex_url": "https://dexscreener.com/solana/fjpoqzykcx9melkputfu62bzonbjejbtbwvjmctzi7er",
+      "explorer_url": "https://solscan.io/account/9mV4WUukVsva5wYcYW4veo34CNDiF44sh3Ji65JNdvh5",
+      "reported_to_chat": false
     }
   ],
   "sandbox_wallet": "0x5e71a9E84B2F90C11d43a68C9B77F1A02cD4109E",
   "sandbox_sol_wallet": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
   "sandbox_trials_last_cycle": {
-    "tested": 12,
-    "passed": 54,
+    "tested": 14,
+    "passed": 55,
     "simulated_open": 5,
     "onchain_pow_promoted": 0
   },
-  "real_pow_onchain_count": 12,
+  "real_pow_onchain_count": 13,
   "gpu_l1_pow_count": 42,
   "games_count": 7,
   "grid_5x5_count": 5
