@@ -1,16 +1,27 @@
 {
   "agent_name": "OmniRPC Autonomous Mining Agent",
   "version": "3.0",
-  "total_cycles": 149,
-  "cursor_evm_offset": 94,
-  "cursor_bs_offset": 108,
-  "cursor_query_batch": 3,
-  "last_cycle_at": "2026-12-26T19:54:06Z",
+  "total_cycles": 150,
+  "cursor_evm_offset": 244,
+  "cursor_bs_offset": 53,
+  "cursor_query_batch": 0,
+  "last_cycle_at": "2026-12-26T23:21:03Z",
   "known_protocols_count": 55,
   "newly_added_last_cycle": 0,
   "ai_llm_enabled": false,
-  "last_agent_brief_ar": "الدورة #149: مسح 392 شبكة + Blockscout + WhatToMine؛ المجموع الصافي: 13 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 6 لعبة تعدين (4 بنظام المربعات 5x5 فـ /games).",
+  "last_agent_brief_ar": "الدورة #150: مسح 392 شبكة + Blockscout + WhatToMine؛ المجموع الصافي: 13 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 6 لعبة تعدين (4 بنظام المربعات 5x5 فـ /games).",
   "cycle_logs": [
+    {
+      "scan_id": 150,
+      "timestamp": "2026-12-26T23:21:03Z",
+      "duration_s": 37.2,
+      "evm_chains_scanned": 180,
+      "total_chains_scanned": 392,
+      "matched_in_scan": 52,
+      "newly_registered": 0,
+      "new_names": [],
+      "total_registry_size": 55
+    },
     {
       "scan_id": 149,
       "timestamp": "2026-12-26T19:54:06Z",
@@ -437,17 +448,6 @@
       "scan_id": 111,
       "timestamp": "2026-12-17T21:45:05Z",
       "duration_s": 49.7,
-      "evm_chains_scanned": 180,
-      "total_chains_scanned": 392,
-      "matched_in_scan": 50,
-      "newly_registered": 0,
-      "new_names": [],
-      "total_registry_size": 53
-    },
-    {
-      "scan_id": 110,
-      "timestamp": "2026-12-17T17:35:10Z",
-      "duration_s": 48.0,
       "evm_chains_scanned": 180,
       "total_chains_scanned": 392,
       "matched_in_scan": 50,
@@ -1415,7 +1415,7 @@
   "sandbox_wallet": "0x5e71a9E84B2F90C11d43a68C9B77F1A02cD4109E",
   "sandbox_sol_wallet": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
   "sandbox_trials_last_cycle": {
-    "tested": 14,
+    "tested": 15,
     "passed": 55,
     "simulated_open": 5,
     "onchain_pow_promoted": 0
