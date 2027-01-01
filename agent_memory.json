@@ -1,16 +1,27 @@
 {
   "agent_name": "OmniRPC Autonomous Mining Agent",
   "version": "3.0",
-  "total_cycles": 167,
-  "cursor_evm_offset": 402,
-  "cursor_bs_offset": 110,
-  "cursor_query_batch": 1,
-  "last_cycle_at": "2026-12-31T19:26:31Z",
+  "total_cycles": 168,
+  "cursor_evm_offset": 552,
+  "cursor_bs_offset": 55,
+  "cursor_query_batch": 2,
+  "last_cycle_at": "2027-01-01T01:08:57Z",
   "known_protocols_count": 55,
   "newly_added_last_cycle": 0,
   "ai_llm_enabled": false,
-  "last_agent_brief_ar": "الدورة #167: مسح 392 شبكة + Blockscout + WhatToMine؛ المجموع الصافي: 13 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 6 لعبة تعدين (4 بنظام المربعات 5x5 فـ /games).",
+  "last_agent_brief_ar": "الدورة #168: مسح 392 شبكة + Blockscout + WhatToMine؛ المجموع الصافي: 13 عقد PoW حقيقي + 42 عملة GPU L1 صغيرة + 6 لعبة تعدين (4 بنظام المربعات 5x5 فـ /games).",
   "cycle_logs": [
+    {
+      "scan_id": 168,
+      "timestamp": "2027-01-01T01:08:57Z",
+      "duration_s": 38.7,
+      "evm_chains_scanned": 180,
+      "total_chains_scanned": 392,
+      "matched_in_scan": 51,
+      "newly_registered": 0,
+      "new_names": [],
+      "total_registry_size": 55
+    },
     {
       "scan_id": 167,
       "timestamp": "2026-12-31T19:26:31Z",
@@ -443,17 +454,6 @@
         "Parano1d (NOID) — GPU L1 PoW"
       ],
       "total_registry_size": 54
-    },
-    {
-      "scan_id": 128,
-      "timestamp": "2026-12-21T08:20:23Z",
-      "duration_s": 49.1,
-      "evm_chains_scanned": 180,
-      "total_chains_scanned": 392,
-      "matched_in_scan": 50,
-      "newly_registered": 0,
-      "new_names": [],
-      "total_registry_size": 53
     }
   ],
   "user_directives": [
